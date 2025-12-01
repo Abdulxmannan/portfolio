@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mannan's portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/3446991a29.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/logo2.png" alt="Mannan's Logo" class="logo">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Me</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">portfolio</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-text">
+                <p>AI Engineer</p>
+                <h1>I'm <span>Abdul Mannan</span><br> From Pakistan</h1>
+            </div>
+        </div>
+    </div>
+    <!-- -----------------about------------- -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/my_user.png">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>
+                        I hold a degree in Artificial Intelligence, which set the foundation for my interest in
+                        intelligent systems and modern development. I began my journey with a fellowship at Bytewise,
+                        where I strengthened my skills in software development and AI tools.
+                        <br><br>Currently, I'm a Full Stack AI Intern at Devsinc, building applications that combine
+                        traditional full-stack engineering with practical AI integrations. I’m passionate about
+                        learning, experimenting, and creating solutions that make an impact.
+                    </p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-content active-tab" id="skills">
+                        <ul>
+                            <li><span>HTML & CSS</span><br>Web development</li>
+                            <li><span>Artificial Intelligence</span><br>Building intelligent systems and automating
+                                workflows</li>
+                            <li><span>LangGraph</span><br>Designing graph-based LLM agents with structured control</li>
+                            <li><span>LangChain</span><br>Building AI-powered applications with modular LLM tools</li>
+                            <li><span>Python</span><br>Programming language for AI and web development</li>
+                            <li><span>JavaScript</span><br>Web development and interactivity</li>
+                        </ul>
+                    </div>
+                    <div class="tab-content" id="experience">
+                        <ul>
+                            <li><span>OCT 2025 - Current</span><br>Full-Stack AI Intern at Devsinc</li>
+                            <li><span>June 2024 - SEPT 2024</span><br>Fellow at Bytewise</li>
+                        </ul>
+                    </div>
+                    <div class="tab-content" id="education">
+                        <ul>
+                            <li><span>Bachlors in Artificial Intelligence</span><br>Islamia Uniersity Bahawalpur</li>
+                            <li><span>FSC-Pre Engineering</span><br>Sadiq Engerton College</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!--------------------services------------------->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div class="service-item">
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Development</h2>
+                <p>Creating modern, responsive websites with clean and efficient code.</p>
+                <a href="#">learn more</a>
+            </div>
+
+            <div class="service-item">
+                <i class="fas fa-laptop-code"></i>
+                <h2>AI development</h2>
+                <p>AI development powered by LangChain and LangGraph workflows.</p>
+                <a href="#">learn more</a>
+            </div>
+
+            <div class="service-item">
+                <i class="fas fa-brain"></i>
+                <h2>LangGraph</h2>
+                <p>Building intelligent AI workflows and agents using LangChain and LangGraph.</p>
+                <a href="#">learn more</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!----------------------Portfolio--------------------->
+
+<div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="images/Transformer.png" alt="Transformer Architecture">
+                    </div>
+                    <div class="work-content">
+                        <h3>Transformer Architecture</h3>
+                        <p>Deep dive into transformer models and attention mechanisms for modern NLP applications.
+                            Exploring state-of-the-art language understanding.</p>
+                        <a href="https://github.com/Abdulxmannan/Transformer-from-scretch" class="work-link" title="View Project">
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="images/Agentic-RAG-Banner.png" alt="Agentic RAG System">
+                    </div>
+                    <div class="work-content">
+                        <h3>Agentic RAG System</h3>
+                        <p>Advanced Retrieval-Augmented Generation system with intelligent agents for enhanced
+                            information retrieval and context-aware responses.</p>
+                        <a href="https://github.com/Abdulxmannan/AI-Agent" class="work-link" title="View Project">
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="images/LangGraph.png" alt="LangGraph Application">
+                    </div>
+                    <div class="work-content">
+                        <h3>LangGraph Application</h3>
+                        <p>Building complex AI workflows with LangGraph to create structured, graph-based LLM agents
+                            with advanced control flow.</p>
+                        <a href="https://github.com/Abdulxmannan/LangGraph_Practice" class="work-link" title="View Project">
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+<script src="script.js"></script>
+</body>
+
+</html>
